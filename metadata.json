@@ -1,0 +1,6 @@
+{
+  "name": "Tetris World Championship",
+  "description": "Classic Tetris in a 2026 international football tournament atmosphere. Choose Spain in Group H and battle through Cape Verde, Saudi Arabia, and Uruguay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
